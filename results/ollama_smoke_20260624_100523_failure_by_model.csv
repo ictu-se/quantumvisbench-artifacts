@@ -1,0 +1,7 @@
+model,n,core_full_match,correct,invalid_json,false_plot,over_refusal,wrong_task_type,wrong_metric,wrong_group_by,wrong_chart_type,wrong_filter,other_mismatch
+deepseek-r1:1.5b,60,0,0,60,0,0,0,0,0,0,0,0
+granite-code:3b,60,27,0,0,22,0,26,27,29,27,60,0
+llama3.2:3b,60,24,0,0,22,0,26,16,28,31,60,0
+phi3.5:latest,60,5,0,40,8,0,11,10,14,9,20,0
+qwen2.5-coder:3b,60,18,5,0,21,0,25,19,34,23,47,0
+qwen2.5:3b,60,17,4,0,16,0,23,23,38,10,47,0

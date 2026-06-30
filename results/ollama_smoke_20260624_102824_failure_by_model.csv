@@ -1,0 +1,4 @@
+model,n,core_full_match,correct,invalid_json,false_plot,over_refusal,wrong_task_type,wrong_metric,wrong_group_by,wrong_chart_type,wrong_filter,other_mismatch
+granite-code:3b,226,0,0,2,90,0,97,101,112,112,224,0
+llama3.2:3b,226,0,0,0,91,0,98,70,95,122,225,0
+qwen2.5:3b,226,10,10,0,56,0,72,104,150,38,193,0

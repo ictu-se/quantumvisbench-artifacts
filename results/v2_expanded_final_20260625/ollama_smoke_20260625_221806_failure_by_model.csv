@@ -1,0 +1,5 @@
+model,n,core_full_match,correct,invalid_json,false_plot,over_refusal,wrong_task_type,wrong_metric,wrong_group_by,wrong_chart_type,wrong_filter,other_mismatch
+qwen2.5-coder:7b,324,103,103,4,27,40,115,83,51,71,132,0
+qwen2.5:7b,324,100,100,2,44,9,162,102,40,77,122,0
+qwen3:14b,324,127,127,0,13,4,69,89,84,17,112,0
+qwen3:8b,324,120,120,0,63,11,143,101,49,92,128,0

@@ -1,0 +1,445 @@
+{
+  "started": "2026-06-25T00:53:33",
+  "deadline": "2026-06-25T06:00:00",
+  "project": ".",
+  "tasks": [
+    {
+      "name": "challenge_large_cross_family",
+      "command": [
+        "python",
+        "scripts/run_ollama_intent_smoke.py",
+        "--intents",
+        "data/quantumvis_intents_challenge_test.jsonl",
+        "--out-dir",
+        "results/overnight_20260625",
+        "--models",
+        "qwen2.5:7b",
+        "qwen2.5-coder:7b",
+        "granite-code:8b",
+        "codegemma:7b",
+        "mistral-small:24b",
+        "gemma3:27b",
+        "--limit",
+        "36",
+        "--timeout",
+        "300",
+        "--num-predict",
+        "220"
+      ],
+      "started": "2026-06-25T00:53:33",
+      "deadline": "2026-06-25T06:00:00",
+      "skipped": false,
+      "returncode": 0,
+      "elapsed_sec": 1095.03,
+      "outputs": {
+        "jsonl": "results/overnight_20260625/ollama_smoke_20260625_005333.jsonl",
+        "summary": "results/overnight_20260625/ollama_smoke_20260625_005333_summary.json"
+      },
+      "finished": "2026-06-25T01:11:48",
+      "summary": {
+        "qwen2.5:7b": {
+          "n": 36,
+          "json_valid": 1.0,
+          "full_match": 0.027777777777777776,
+          "answerability": 0.8611111111111112,
+          "task_type": 0.4166666666666667,
+          "metric": 0.6944444444444444,
+          "chart_type": 0.8611111111111112,
+          "mean_elapsed_sec": 3.351138888888889
+        },
+        "qwen2.5-coder:7b": {
+          "n": 36,
+          "json_valid": 1.0,
+          "full_match": 0.16666666666666666,
+          "answerability": 1.0,
+          "task_type": 0.6388888888888888,
+          "metric": 0.6944444444444444,
+          "chart_type": 0.9166666666666666,
+          "mean_elapsed_sec": 3.2414722222222223
+        },
+        "granite-code:8b": {
+          "n": 36,
+          "json_valid": 1.0,
+          "full_match": 0.0,
+          "answerability": 0.8055555555555556,
+          "task_type": 0.3333333333333333,
+          "metric": 0.5,
+          "chart_type": 0.5,
+          "mean_elapsed_sec": 3.2288888888888887
+        },
+        "codegemma:7b": {
+          "n": 36,
+          "json_valid": 1.0,
+          "full_match": 0.1111111111111111,
+          "answerability": 0.8055555555555556,
+          "task_type": 0.4166666666666667,
+          "metric": 0.4722222222222222,
+          "chart_type": 0.5833333333333334,
+          "mean_elapsed_sec": 3.789444444444444
+        },
+        "mistral-small:24b": {
+          "n": 36,
+          "json_valid": 1.0,
+          "full_match": 0.3333333333333333,
+          "answerability": 1.0,
+          "task_type": 1.0,
+          "metric": 0.8055555555555556,
+          "chart_type": 1.0,
+          "mean_elapsed_sec": 5.400833333333334
+        },
+        "gemma3:27b": {
+          "n": 36,
+          "json_valid": 1.0,
+          "full_match": 0.0,
+          "answerability": 0.8888888888888888,
+          "task_type": 0.5555555555555556,
+          "metric": 0.7777777777777778,
+          "chart_type": 0.7777777777777778,
+          "mean_elapsed_sec": 11.041305555555557
+        }
+      }
+    },
+    {
+      "name": "challenge_large_cross_family_failure_analysis",
+      "command": [
+        "python",
+        "scripts/analyze_ollama_failures.py",
+        "--predictions",
+        "results/overnight_20260625/ollama_smoke_20260625_005333.jsonl",
+        "--records",
+        "data/quantumvis_intents_challenge_test.jsonl",
+        "--out-dir",
+        "results/overnight_20260625"
+      ],
+      "started": "2026-06-25T01:11:48",
+      "skipped": false,
+      "returncode": 0,
+      "elapsed_sec": 0.119,
+      "finished": "2026-06-25T01:11:48"
+    },
+    {
+      "name": "challenge_qwen3_no_think",
+      "command": [
+        "python",
+        "scripts/run_ollama_intent_smoke.py",
+        "--intents",
+        "data/quantumvis_intents_challenge_test.jsonl",
+        "--out-dir",
+        "results/overnight_20260625",
+        "--models",
+        "qwen3:8b",
+        "qwen3:14b",
+        "qwen3:30b-a3b",
+        "--limit",
+        "36",
+        "--timeout",
+        "300",
+        "--num-predict",
+        "220",
+        "--no-think"
+      ],
+      "started": "2026-06-25T01:11:48",
+      "deadline": "2026-06-25T06:00:00",
+      "skipped": false,
+      "returncode": 0,
+      "elapsed_sec": 540.015,
+      "outputs": {
+        "jsonl": "results/overnight_20260625/ollama_smoke_20260625_011149.jsonl",
+        "summary": "results/overnight_20260625/ollama_smoke_20260625_011149_summary.json"
+      },
+      "finished": "2026-06-25T01:20:48",
+      "summary": {
+        "qwen3:8b": {
+          "n": 36,
+          "json_valid": 1.0,
+          "full_match": 0.4722222222222222,
+          "answerability": 0.8888888888888888,
+          "task_type": 0.7777777777777778,
+          "metric": 0.8055555555555556,
+          "chart_type": 0.7777777777777778,
+          "mean_elapsed_sec": 3.4192777777777774
+        },
+        "qwen3:14b": {
+          "n": 36,
+          "json_valid": 1.0,
+          "full_match": 0.19444444444444445,
+          "answerability": 0.9444444444444444,
+          "task_type": 0.5277777777777778,
+          "metric": 0.6944444444444444,
+          "chart_type": 0.8333333333333334,
+          "mean_elapsed_sec": 4.4503055555555555
+        },
+        "qwen3:30b-a3b": {
+          "n": 36,
+          "json_valid": 0.0,
+          "full_match": 0.0,
+          "answerability": 0.0,
+          "task_type": 0.0,
+          "metric": 0.0,
+          "chart_type": 0.0,
+          "mean_elapsed_sec": 6.909111111111112
+        }
+      }
+    },
+    {
+      "name": "challenge_qwen3_no_think_failure_analysis",
+      "command": [
+        "python",
+        "scripts/analyze_ollama_failures.py",
+        "--predictions",
+        "results/overnight_20260625/ollama_smoke_20260625_011149.jsonl",
+        "--records",
+        "data/quantumvis_intents_challenge_test.jsonl",
+        "--out-dir",
+        "results/overnight_20260625"
+      ],
+      "started": "2026-06-25T01:20:48",
+      "skipped": false,
+      "returncode": 0,
+      "elapsed_sec": 0.118,
+      "finished": "2026-06-25T01:20:49"
+    },
+    {
+      "name": "benchpress_large_cross_family",
+      "command": [
+        "python",
+        "scripts/run_ollama_intent_smoke.py",
+        "--intents",
+        "data/quantumvis_intents_benchpress_public_test.jsonl",
+        "--out-dir",
+        "results/overnight_20260625",
+        "--models",
+        "qwen2.5:7b",
+        "qwen2.5-coder:7b",
+        "granite-code:8b",
+        "codegemma:7b",
+        "mistral-small:24b",
+        "gemma3:27b",
+        "--limit",
+        "55",
+        "--timeout",
+        "300",
+        "--num-predict",
+        "220"
+      ],
+      "started": "2026-06-25T01:20:49",
+      "deadline": "2026-06-25T06:00:00",
+      "skipped": false,
+      "returncode": 0,
+      "elapsed_sec": 1530.042,
+      "outputs": {
+        "jsonl": "results/overnight_20260625/ollama_smoke_20260625_012049.jsonl",
+        "summary": "results/overnight_20260625/ollama_smoke_20260625_012049_summary.json"
+      },
+      "finished": "2026-06-25T01:46:19",
+      "summary": {
+        "qwen2.5:7b": {
+          "n": 55,
+          "json_valid": 1.0,
+          "full_match": 0.10909090909090909,
+          "answerability": 0.9818181818181818,
+          "task_type": 0.9818181818181818,
+          "metric": 0.8727272727272727,
+          "chart_type": 0.9818181818181818,
+          "mean_elapsed_sec": 3.251454545454546
+        },
+        "qwen2.5-coder:7b": {
+          "n": 55,
+          "json_valid": 1.0,
+          "full_match": 0.2545454545454545,
+          "answerability": 1.0,
+          "task_type": 1.0,
+          "metric": 0.8727272727272727,
+          "chart_type": 1.0,
+          "mean_elapsed_sec": 3.0166181818181816
+        },
+        "granite-code:8b": {
+          "n": 55,
+          "json_valid": 1.0,
+          "full_match": 0.07272727272727272,
+          "answerability": 0.8727272727272727,
+          "task_type": 0.8727272727272727,
+          "metric": 0.8909090909090909,
+          "chart_type": 0.8727272727272727,
+          "mean_elapsed_sec": 2.867236363636364
+        },
+        "codegemma:7b": {
+          "n": 55,
+          "json_valid": 1.0,
+          "full_match": 0.05454545454545454,
+          "answerability": 0.8727272727272727,
+          "task_type": 0.8727272727272727,
+          "metric": 0.8909090909090909,
+          "chart_type": 0.7090909090909091,
+          "mean_elapsed_sec": 3.4838545454545455
+        },
+        "mistral-small:24b": {
+          "n": 55,
+          "json_valid": 1.0,
+          "full_match": 0.2545454545454545,
+          "answerability": 0.9818181818181818,
+          "task_type": 0.9818181818181818,
+          "metric": 0.8727272727272727,
+          "chart_type": 0.9818181818181818,
+          "mean_elapsed_sec": 4.855363636363637
+        },
+        "gemma3:27b": {
+          "n": 55,
+          "json_valid": 0.9818181818181818,
+          "full_match": 0.0,
+          "answerability": 0.9636363636363636,
+          "task_type": 0.9636363636363636,
+          "metric": 0.8727272727272727,
+          "chart_type": 0.9636363636363636,
+          "mean_elapsed_sec": 10.334945454545455
+        }
+      }
+    },
+    {
+      "name": "benchpress_large_cross_family_failure_analysis",
+      "command": [
+        "python",
+        "scripts/analyze_ollama_failures.py",
+        "--predictions",
+        "results/overnight_20260625/ollama_smoke_20260625_012049.jsonl",
+        "--records",
+        "data/quantumvis_intents_benchpress_public_test.jsonl",
+        "--out-dir",
+        "results/overnight_20260625"
+      ],
+      "started": "2026-06-25T01:46:19",
+      "skipped": false,
+      "returncode": 0,
+      "elapsed_sec": 0.122,
+      "finished": "2026-06-25T01:46:19"
+    },
+    {
+      "name": "benchpress_qwen3_no_think",
+      "command": [
+        "python",
+        "scripts/run_ollama_intent_smoke.py",
+        "--intents",
+        "data/quantumvis_intents_benchpress_public_test.jsonl",
+        "--out-dir",
+        "results/overnight_20260625",
+        "--models",
+        "qwen3:8b",
+        "qwen3:14b",
+        "qwen3:30b-a3b",
+        "--limit",
+        "55",
+        "--timeout",
+        "300",
+        "--num-predict",
+        "220",
+        "--no-think"
+      ],
+      "started": "2026-06-25T01:46:19",
+      "deadline": "2026-06-25T06:00:00",
+      "skipped": false,
+      "returncode": 0,
+      "elapsed_sec": 765.023,
+      "outputs": {
+        "jsonl": "results/overnight_20260625/ollama_smoke_20260625_014619.jsonl",
+        "summary": "results/overnight_20260625/ollama_smoke_20260625_014619_summary.json"
+      },
+      "finished": "2026-06-25T01:59:04",
+      "summary": {
+        "qwen3:8b": {
+          "n": 55,
+          "json_valid": 1.0,
+          "full_match": 0.41818181818181815,
+          "answerability": 0.9818181818181818,
+          "task_type": 0.9818181818181818,
+          "metric": 0.8727272727272727,
+          "chart_type": 0.9818181818181818,
+          "mean_elapsed_sec": 3.2388181818181816
+        },
+        "qwen3:14b": {
+          "n": 55,
+          "json_valid": 1.0,
+          "full_match": 0.4727272727272727,
+          "answerability": 0.9818181818181818,
+          "task_type": 0.9818181818181818,
+          "metric": 0.8727272727272727,
+          "chart_type": 0.9818181818181818,
+          "mean_elapsed_sec": 3.9493636363636364
+        },
+        "qwen3:30b-a3b": {
+          "n": 55,
+          "json_valid": 0.0,
+          "full_match": 0.0,
+          "answerability": 0.0,
+          "task_type": 0.0,
+          "metric": 0.0,
+          "chart_type": 0.0,
+          "mean_elapsed_sec": 6.584363636363636
+        }
+      }
+    },
+    {
+      "name": "benchpress_qwen3_no_think_failure_analysis",
+      "command": [
+        "python",
+        "scripts/analyze_ollama_failures.py",
+        "--predictions",
+        "results/overnight_20260625/ollama_smoke_20260625_014619.jsonl",
+        "--records",
+        "data/quantumvis_intents_benchpress_public_test.jsonl",
+        "--out-dir",
+        "results/overnight_20260625"
+      ],
+      "started": "2026-06-25T01:59:04",
+      "skipped": false,
+      "returncode": 0,
+      "elapsed_sec": 0.116,
+      "finished": "2026-06-25T01:59:04"
+    },
+    {
+      "name": "sample_challenge_large_for_judge",
+      "command": [
+        "python",
+        "scripts/sample_predictions_for_judge.py",
+        "--predictions",
+        "results/overnight_20260625/challenge_large_merged_for_judge.jsonl",
+        "--out",
+        "results/overnight_20260625/judge32_challenge_large_sample.jsonl",
+        "--per-model",
+        "3",
+        "--seed",
+        "625"
+      ],
+      "started": "2026-06-25T01:59:04",
+      "skipped": false,
+      "returncode": 0,
+      "elapsed_sec": 0.07,
+      "finished": "2026-06-25T01:59:04"
+    },
+    {
+      "name": "qwen3_32b_judge_challenge_large_sample",
+      "command": [
+        "python",
+        "scripts/run_llm_as_judge.py",
+        "--predictions",
+        "results/overnight_20260625/judge32_challenge_large_sample.jsonl",
+        "--records",
+        "data/quantumvis_intents_challenge_test.jsonl",
+        "--out-dir",
+        "results/overnight_20260625",
+        "--judge-model",
+        "qwen3:32b",
+        "--timeout",
+        "300",
+        "--num-predict",
+        "160",
+        "--no-think"
+      ],
+      "started": "2026-06-25T01:59:04",
+      "skipped": false,
+      "returncode": 0,
+      "elapsed_sec": 362.5,
+      "finished": "2026-06-25T02:05:07"
+    }
+  ],
+  "finished": "2026-06-25T02:05:07"
+}

@@ -1,0 +1,27 @@
+{
+  "num_records": 405,
+  "splits": {
+    "train": 55,
+    "dev": 324,
+    "test": 26
+  },
+  "template_families": [
+    "compare_family_metric",
+    "distribution_metric",
+    "family_filtered_distribution",
+    "rank_family_metric",
+    "relationship_metrics",
+    "scale_filtered_distribution",
+    "scale_filtered_rank",
+    "unsupported_missing_backend_runtime",
+    "unsupported_with_scale_filter"
+  ],
+  "answerable": 377,
+  "unsupported": 28,
+  "outputs": {
+    "all": "G:\\My Drive\\NL2Vis_GenAI_Research_2025_2026\\manuscripts\\10_quantumvisbench_qse_nl2vis\\data\\quantumvis_intents_v0.jsonl",
+    "train": "G:\\My Drive\\NL2Vis_GenAI_Research_2025_2026\\manuscripts\\10_quantumvisbench_qse_nl2vis\\data\\quantumvis_intents_v0_train.jsonl",
+    "dev": "G:\\My Drive\\NL2Vis_GenAI_Research_2025_2026\\manuscripts\\10_quantumvisbench_qse_nl2vis\\data\\quantumvis_intents_v0_dev.jsonl",
+    "test": "G:\\My Drive\\NL2Vis_GenAI_Research_2025_2026\\manuscripts\\10_quantumvisbench_qse_nl2vis\\data\\quantumvis_intents_v0_test.jsonl"
+  }
+}

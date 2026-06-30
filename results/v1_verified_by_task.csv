@@ -1,0 +1,13 @@
+model,gold_task_type,n,strict_correct,strict_accuracy
+granite-code:3b,compare,63,0,0.0
+granite-code:3b,distribution,65,41,0.630769
+granite-code:3b,relationship,7,7,1.0
+granite-code:3b,unsupported,91,9,0.098901
+llama3.2:3b,compare,63,1,0.015873
+llama3.2:3b,distribution,65,27,0.415385
+llama3.2:3b,relationship,7,7,1.0
+llama3.2:3b,unsupported,91,30,0.32967
+qwen2.5:3b,compare,63,3,0.047619
+qwen2.5:3b,distribution,65,50,0.769231
+qwen2.5:3b,relationship,7,7,1.0
+qwen2.5:3b,unsupported,91,66,0.725275

@@ -1,0 +1,29 @@
+{
+  "records": 180,
+  "split_counts": {
+    "train": 108,
+    "dev": 36,
+    "test": 36
+  },
+  "answerable": 126,
+  "unsupported": 54,
+  "template_families": [
+    "challenge_ambiguous_multi_intent",
+    "challenge_benchpress_keyword_trap",
+    "challenge_benchpress_size_runtime_relationship",
+    "challenge_benchpress_topology_synonym",
+    "challenge_compiler_filter_synonym",
+    "challenge_keyword_trap_runtime_negated",
+    "challenge_schema_switch_unsupported",
+    "challenge_synonym_best_execution",
+    "challenge_synonym_reliability_calibration",
+    "challenge_synonym_reliability_static_unsupported"
+  ],
+  "sources": [
+    "backend_calibrations",
+    "benchpress_public_transpile_results",
+    "execution_trials",
+    "qasm_static",
+    "transpilation_runs"
+  ]
+}

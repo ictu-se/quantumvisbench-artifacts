@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "QuantumVisBench: Data and Reproducibility Artifacts for Natural-Language Visual Analytics in Quantum Software Engineering"
+message: "If you use this dataset or code, please cite the archived Zenodo release."
+type: dataset
+authors:
+  - family-names: Luong
+    given-names: Thi Minh-Hue
+  - family-names: Nguyen
+    given-names: The-Vinh
+keywords:
+  - NL2Vis
+  - quantum software engineering
+  - visual analytics
+  - benchmark
+  - intent parsing
+  - LLM evaluation
+  - Ollama
+  - verifier
+license: CC-BY-4.0
+repository-code: "https://github.com/ictu-se/quantumvisbench-artifacts"
+date-released: "2026-07-01"

@@ -1,0 +1,7 @@
+model,n,core_full_match,correct,invalid_json,false_plot,over_refusal,wrong_task_type,wrong_metric,wrong_group_by,wrong_chart_type,wrong_filter,other_mismatch
+codegemma:7b,36,4,4,0,7,0,21,19,12,15,22,0
+gemma3:27b,36,0,0,0,4,0,16,8,7,8,36,0
+granite-code:8b,36,0,0,0,7,0,24,18,12,18,31,0
+mistral-small:24b,36,12,12,0,0,0,0,7,12,0,22,0
+qwen2.5-coder:7b,36,6,6,0,0,0,13,11,15,3,21,0
+qwen2.5:7b,36,1,1,0,5,0,21,11,14,5,19,0

@@ -1,0 +1,32 @@
+{
+  "qwen3:8b": {
+    "n": 36,
+    "json_valid": 1.0,
+    "full_match": 0.4722222222222222,
+    "answerability": 0.8888888888888888,
+    "task_type": 0.7777777777777778,
+    "metric": 0.8055555555555556,
+    "chart_type": 0.7777777777777778,
+    "mean_elapsed_sec": 3.4192777777777774
+  },
+  "qwen3:14b": {
+    "n": 36,
+    "json_valid": 1.0,
+    "full_match": 0.19444444444444445,
+    "answerability": 0.9444444444444444,
+    "task_type": 0.5277777777777778,
+    "metric": 0.6944444444444444,
+    "chart_type": 0.8333333333333334,
+    "mean_elapsed_sec": 4.4503055555555555
+  },
+  "qwen3:30b-a3b": {
+    "n": 36,
+    "json_valid": 0.0,
+    "full_match": 0.0,
+    "answerability": 0.0,
+    "task_type": 0.0,
+    "metric": 0.0,
+    "chart_type": 0.0,
+    "mean_elapsed_sec": 6.909111111111112
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "qwen2.5:3b": {
+    "n": 60,
+    "json_valid": 1.0,
+    "full_match": 0.2833333333333333,
+    "answerability": 0.7333333333333333,
+    "task_type": 0.6166666666666667,
+    "metric": 0.6166666666666667,
+    "chart_type": 0.8333333333333334,
+    "mean_elapsed_sec": 2.67535
+  },
+  "llama3.2:3b": {
+    "n": 60,
+    "json_valid": 1.0,
+    "full_match": 0.4,
+    "answerability": 0.6333333333333333,
+    "task_type": 0.5666666666666667,
+    "metric": 0.7333333333333333,
+    "chart_type": 0.48333333333333334,
+    "mean_elapsed_sec": 2.53905
+  },
+  "qwen2.5-coder:3b": {
+    "n": 60,
+    "json_valid": 1.0,
+    "full_match": 0.3,
+    "answerability": 0.65,
+    "task_type": 0.5833333333333334,
+    "metric": 0.6833333333333333,
+    "chart_type": 0.6166666666666667,
+    "mean_elapsed_sec": 2.7818833333333335
+  },
+  "granite-code:3b": {
+    "n": 60,
+    "json_valid": 1.0,
+    "full_match": 0.45,
+    "answerability": 0.6333333333333333,
+    "task_type": 0.5666666666666667,
+    "metric": 0.55,
+    "chart_type": 0.55,
+    "mean_elapsed_sec": 2.7135166666666666
+  },
+  "phi3.5:latest": {
+    "n": 60,
+    "json_valid": 0.3333333333333333,
+    "full_match": 0.08333333333333333,
+    "answerability": 0.2,
+    "task_type": 0.15,
+    "metric": 0.16666666666666666,
+    "chart_type": 0.18333333333333332,
+    "mean_elapsed_sec": 3.127483333333333
+  },
+  "deepseek-r1:1.5b": {
+    "n": 60,
+    "json_valid": 0.0,
+    "full_match": 0.0,
+    "answerability": 0.0,
+    "task_type": 0.0,
+    "metric": 0.0,
+    "chart_type": 0.0,
+    "mean_elapsed_sec": 3.0674833333333336
+  }
+}

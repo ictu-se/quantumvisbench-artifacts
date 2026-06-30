@@ -1,0 +1,62 @@
+{
+  "qwen2.5:7b": {
+    "n": 36,
+    "json_valid": 1.0,
+    "full_match": 0.027777777777777776,
+    "answerability": 0.8611111111111112,
+    "task_type": 0.4166666666666667,
+    "metric": 0.6944444444444444,
+    "chart_type": 0.8611111111111112,
+    "mean_elapsed_sec": 3.351138888888889
+  },
+  "qwen2.5-coder:7b": {
+    "n": 36,
+    "json_valid": 1.0,
+    "full_match": 0.16666666666666666,
+    "answerability": 1.0,
+    "task_type": 0.6388888888888888,
+    "metric": 0.6944444444444444,
+    "chart_type": 0.9166666666666666,
+    "mean_elapsed_sec": 3.2414722222222223
+  },
+  "granite-code:8b": {
+    "n": 36,
+    "json_valid": 1.0,
+    "full_match": 0.0,
+    "answerability": 0.8055555555555556,
+    "task_type": 0.3333333333333333,
+    "metric": 0.5,
+    "chart_type": 0.5,
+    "mean_elapsed_sec": 3.2288888888888887
+  },
+  "codegemma:7b": {
+    "n": 36,
+    "json_valid": 1.0,
+    "full_match": 0.1111111111111111,
+    "answerability": 0.8055555555555556,
+    "task_type": 0.4166666666666667,
+    "metric": 0.4722222222222222,
+    "chart_type": 0.5833333333333334,
+    "mean_elapsed_sec": 3.789444444444444
+  },
+  "mistral-small:24b": {
+    "n": 36,
+    "json_valid": 1.0,
+    "full_match": 0.3333333333333333,
+    "answerability": 1.0,
+    "task_type": 1.0,
+    "metric": 0.8055555555555556,
+    "chart_type": 1.0,
+    "mean_elapsed_sec": 5.400833333333334
+  },
+  "gemma3:27b": {
+    "n": 36,
+    "json_valid": 1.0,
+    "full_match": 0.0,
+    "answerability": 0.8888888888888888,
+    "task_type": 0.5555555555555556,
+    "metric": 0.7777777777777778,
+    "chart_type": 0.7777777777777778,
+    "mean_elapsed_sec": 11.041305555555557
+  }
+}

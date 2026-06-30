@@ -1,0 +1,32 @@
+{
+  "qwen3:8b": {
+    "n": 55,
+    "json_valid": 1.0,
+    "full_match": 0.41818181818181815,
+    "answerability": 0.9818181818181818,
+    "task_type": 0.9818181818181818,
+    "metric": 0.8727272727272727,
+    "chart_type": 0.9818181818181818,
+    "mean_elapsed_sec": 3.2388181818181816
+  },
+  "qwen3:14b": {
+    "n": 55,
+    "json_valid": 1.0,
+    "full_match": 0.4727272727272727,
+    "answerability": 0.9818181818181818,
+    "task_type": 0.9818181818181818,
+    "metric": 0.8727272727272727,
+    "chart_type": 0.9818181818181818,
+    "mean_elapsed_sec": 3.9493636363636364
+  },
+  "qwen3:30b-a3b": {
+    "n": 55,
+    "json_valid": 0.0,
+    "full_match": 0.0,
+    "answerability": 0.0,
+    "task_type": 0.0,
+    "metric": 0.0,
+    "chart_type": 0.0,
+    "mean_elapsed_sec": 6.584363636363636
+  }
+}

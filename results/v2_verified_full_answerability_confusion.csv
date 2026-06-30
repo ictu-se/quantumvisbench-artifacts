@@ -1,0 +1,4 @@
+model,answerable_to_answerable,answerable_to_unsupported,unsupported_to_answerable,unsupported_to_unsupported
+granite-code:3b,205,17,0,102
+llama3.2:3b,205,17,0,102
+qwen2.5:3b,205,17,0,102

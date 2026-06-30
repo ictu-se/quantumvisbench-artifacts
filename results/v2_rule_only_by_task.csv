@@ -1,0 +1,6 @@
+model,gold_task_type,n,strict_correct,strict_accuracy
+rule-only,compare,157,149,0.949045
+rule-only,distribution,11,5,0.454545
+rule-only,rank,52,0,0.0
+rule-only,relationship,2,1,0.5
+rule-only,unsupported,102,38,0.372549

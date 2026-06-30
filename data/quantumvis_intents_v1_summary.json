@@ -1,0 +1,56 @@
+{
+  "version": "v1",
+  "num_metric_rows": 252,
+  "num_records": 1800,
+  "answerable": 1260,
+  "unsupported": 540,
+  "splits": {
+    "train": 1341,
+    "dev": 233,
+    "test": 226
+  },
+  "split_answerable": {
+    "train": 955,
+    "dev": 170,
+    "test": 135
+  },
+  "split_unsupported": {
+    "train": 386,
+    "dev": 63,
+    "test": 91
+  },
+  "template_families": [
+    "compare_metric_by_group",
+    "distribution_metric",
+    "family_filtered_distribution",
+    "family_variant_compare",
+    "prefix_filtered_complexity",
+    "rank_group_by_metric",
+    "relationship_metrics",
+    "scale_filtered_compare",
+    "scale_filtered_distribution",
+    "unsupported_ambiguous_qse",
+    "unsupported_family_filtered",
+    "unsupported_missing_runtime_backend",
+    "unsupported_scale_filtered",
+    "unsupported_variant_filtered",
+    "variant_filtered_rank",
+    "variant_filtered_relationship"
+  ],
+  "metric_profile": {
+    "families": 131,
+    "algorithm_prefixes": 57,
+    "raw_rows": 132,
+    "transpiled_rows": 120,
+    "max_qubits": 10000,
+    "median_depth": 78.0,
+    "max_depth": 3227202
+  },
+  "outputs": {
+    "metrics_v1": "G:\\My Drive\\NL2Vis_GenAI_Research_2025_2026\\manuscripts\\10_quantumvisbench_qse_nl2vis\\data\\qasm_metrics_v1.csv",
+    "all": "G:\\My Drive\\NL2Vis_GenAI_Research_2025_2026\\manuscripts\\10_quantumvisbench_qse_nl2vis\\data\\quantumvis_intents_v1.jsonl",
+    "train": "G:\\My Drive\\NL2Vis_GenAI_Research_2025_2026\\manuscripts\\10_quantumvisbench_qse_nl2vis\\data\\quantumvis_intents_v1_train.jsonl",
+    "dev": "G:\\My Drive\\NL2Vis_GenAI_Research_2025_2026\\manuscripts\\10_quantumvisbench_qse_nl2vis\\data\\quantumvis_intents_v1_dev.jsonl",
+    "test": "G:\\My Drive\\NL2Vis_GenAI_Research_2025_2026\\manuscripts\\10_quantumvisbench_qse_nl2vis\\data\\quantumvis_intents_v1_test.jsonl"
+  }
+}

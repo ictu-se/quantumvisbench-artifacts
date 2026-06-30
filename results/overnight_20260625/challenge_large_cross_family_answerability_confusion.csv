@@ -1,0 +1,7 @@
+model,answerable_to_answerable,answerable_to_unsupported,unsupported_to_answerable,unsupported_to_unsupported
+codegemma:7b,29,0,7,0
+gemma3:27b,29,0,4,3
+granite-code:8b,29,0,7,0
+mistral-small:24b,29,0,0,7
+qwen2.5-coder:7b,29,0,0,7
+qwen2.5:7b,29,0,5,2

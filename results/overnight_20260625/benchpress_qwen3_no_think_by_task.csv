@@ -1,0 +1,16 @@
+model,gold_task_type,n,strict_correct,strict_accuracy
+qwen3:14b,compare,21,19,0.904762
+qwen3:14b,distribution,8,0,0.0
+qwen3:14b,rank,7,7,1.0
+qwen3:14b,relationship,12,0,0.0
+qwen3:14b,unsupported,7,0,0.0
+qwen3:30b-a3b,compare,21,0,0.0
+qwen3:30b-a3b,distribution,8,0,0.0
+qwen3:30b-a3b,rank,7,0,0.0
+qwen3:30b-a3b,relationship,12,0,0.0
+qwen3:30b-a3b,unsupported,7,0,0.0
+qwen3:8b,compare,21,17,0.809524
+qwen3:8b,distribution,8,0,0.0
+qwen3:8b,rank,7,6,0.857143
+qwen3:8b,relationship,12,0,0.0
+qwen3:8b,unsupported,7,0,0.0

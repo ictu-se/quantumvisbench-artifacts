@@ -1,0 +1,2 @@
+model,answerable_to_answerable,answerable_to_unsupported,unsupported_to_answerable,unsupported_to_unsupported
+rule-only,205,17,2,100

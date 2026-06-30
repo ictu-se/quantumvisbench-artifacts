@@ -1,0 +1,4 @@
+model,answerable_to_answerable,answerable_to_unsupported,unsupported_to_answerable,unsupported_to_unsupported
+qwen3:14b,48,0,1,6
+qwen3:30b-a3b,0,48,0,7
+qwen3:8b,48,0,1,6

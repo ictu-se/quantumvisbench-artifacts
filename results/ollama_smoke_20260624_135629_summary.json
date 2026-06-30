@@ -1,0 +1,32 @@
+{
+  "qwen2.5:3b": {
+    "n": 324,
+    "json_valid": 1.0,
+    "full_match": 0.19444444444444445,
+    "answerability": 0.8055555555555556,
+    "task_type": 0.6419753086419753,
+    "metric": 0.7098765432098766,
+    "chart_type": 0.6728395061728395,
+    "mean_elapsed_sec": 2.6183487654320987
+  },
+  "llama3.2:3b": {
+    "n": 324,
+    "json_valid": 1.0,
+    "full_match": 0.015432098765432098,
+    "answerability": 0.6851851851851852,
+    "task_type": 0.5895061728395061,
+    "metric": 0.654320987654321,
+    "chart_type": 0.6635802469135802,
+    "mean_elapsed_sec": 2.4910895061728398
+  },
+  "granite-code:3b": {
+    "n": 324,
+    "json_valid": 0.9969135802469136,
+    "full_match": 0.0,
+    "answerability": 0.6851851851851852,
+    "task_type": 0.6820987654320988,
+    "metric": 0.5648148148148148,
+    "chart_type": 0.4876543209876543,
+    "mean_elapsed_sec": 2.61525
+  }
+}

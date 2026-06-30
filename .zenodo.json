@@ -1,0 +1,25 @@
+{
+  "title": "QuantumVisBench: Data and Reproducibility Artifacts for Natural-Language Visual Analytics in Quantum Software Engineering",
+  "upload_type": "dataset",
+  "description": "Data, scripts, prediction outputs, verifier outputs, and failure-analysis artifacts for QuantumVisBench, a diagnostic benchmark for natural-language-to-visualization intent reliability over quantum software engineering analytics data.",
+  "creators": [
+    {
+      "name": "Luong Thi Minh-Hue"
+    },
+    {
+      "name": "Nguyen The-Vinh"
+    }
+  ],
+  "keywords": [
+    "NL2Vis",
+    "quantum software engineering",
+    "visual analytics",
+    "benchmark",
+    "intent parsing",
+    "LLM evaluation",
+    "Ollama",
+    "verifier"
+  ],
+  "license": "cc-by-4.0"
+}
+
